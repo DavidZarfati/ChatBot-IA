@@ -1,0 +1,4 @@
+"Come si crea un componente React funzionale?"
+"Qual è la differenza tra let e const in JavaScript?"
+"Come si applica un layout responsive in CSS?"
+"Come si collega un file CSS a una pagina HTML?"
